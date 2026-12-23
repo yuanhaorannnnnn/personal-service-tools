@@ -1,0 +1,14 @@
+[Unit]
+Description=Ctrl+click Codex references in Antigravity (X11)
+PartOf=graphical-session.target
+
+[Service]
+Environment=PYTHONPATH=%h/.local/lib/python3.11/site-packages
+ExecStart=/usr/bin/python3 -B %h/.local/share/codex-mentions/jump.py
+Restart=on-failure
+RestartSec=3s
+NoNewPrivileges=yes
+UMask=0077
+
+[Install]
+WantedBy=graphical-session.target

@@ -1,0 +1,8 @@
+[Unit]
+Description=Sync active Codex Desktop references for Antigravity
+
+[Service]
+Type=oneshot
+UMask=0077
+NoNewPrivileges=yes
+ExecStart=/usr/bin/python3 -B %h/.local/share/codex-mentions/sync.py

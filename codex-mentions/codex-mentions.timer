@@ -1,0 +1,10 @@
+[Unit]
+Description=Refresh local Codex references for Antigravity
+
+[Timer]
+OnStartupSec=10s
+OnUnitInactiveSec=30s
+AccuracySec=2s
+
+[Install]
+WantedBy=timers.target

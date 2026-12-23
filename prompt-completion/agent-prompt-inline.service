@@ -1,0 +1,12 @@
+[Unit]
+Description=Agent prompt completion
+PartOf=graphical-session.target
+
+[Service]
+EnvironmentFile=-%h/.config/agent-prompt-completion/env
+ExecStart=/usr/bin/python3 %h/.local/share/agent-prompt-completion/inline.py
+Restart=on-failure
+RestartSec=2s
+
+[Install]
+WantedBy=graphical-session.target
